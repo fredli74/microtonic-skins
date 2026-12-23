@@ -14,6 +14,7 @@ Tip: right-click the SkinChooser window to open a menu where you can refresh the
 Skin Previews
 -------------
 <p align="center">
+  <img src="Microtonic%20Skins/Christmas/Christmas.png" alt="Christmas" width="200" />
   <img src="Microtonic%20Skins/GinAndTonic/GinTonic.png" alt="Gin &amp; Tonic" width="200" />
   <img src="Microtonic%20Skins/GinAndTonicFlat/GinTonic.png" alt="Gin &amp; Tonic Flat" width="200" />
   <img src="Microtonic%20Skins/GinAndTonicGrey/GinTonic.png" alt="Gin &amp; Tonic Grey" width="200" />
