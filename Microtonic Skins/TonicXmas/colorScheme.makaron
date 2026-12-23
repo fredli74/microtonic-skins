@@ -6,5 +6,5 @@
 @define PROGRAM_MENU_BUTTON_DOWN_COLOR      = #0A0A0A0A
 @define MORPH_LINE_COLOR                    = #F2EBDD
 @define MORPH_CIRCLE_FILL_COLOR             = #F5EEDF
-@define MORPH_CIRCLE_OUTLINE_COLOR          = #8E1A14
+@define MORPH_CIRCLE_OUTLINE_COLOR          = #53100F
 @define DISPLAY_TEXT_COLOR                  = #1F3A24
